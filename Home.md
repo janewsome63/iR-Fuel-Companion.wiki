@@ -7,7 +7,7 @@ Welcome to the iR-Fuel-Companion wiki!
 
 # Logging
 ![Logging Screen](https://www.renovamenia.com/files/public/janewsome63/iR_Fuel_Companion/images/reference_1.png)
-This is an example of what the logging screen looks like. This prints a log of many useful variables, and saves them to the logs directory in the user folder ("C:/User/<username>/AppData/Local/iR Fuel Companion"). It can easily be copied and pasted for sending to teammates and such. None of the text is dynamic, and once printed, it won't change. Here is a list of things that it will print:
+This is an example of what the logging screen looks like. This prints a log of many useful variables, and saves them to the logs directory in the user folder ("C:\User\<username>\AppData\Local\iR Fuel Companion"). It can easily be copied and pasted for sending to teammates and such. None of the text is dynamic, and once printed, it won't change. Here is a list of things that it will print:
 * Program version (on startup)
 * Update notifications (on startup, if enabled)
 * Race weekend info (on sim connect, lists the track, car, track length, date, track rubber and max fuel percentage)
