@@ -38,7 +38,7 @@ This is the settings screen. Here's descriptions of what each of them do:
 * Fuel % for Practice Races - During practice sessions, this will be used as the max fuel percent. Useful when practicing for leagues with limited tank size.
 
 ## Keybindings
-Most of these are toggles for settings that have been explained above, but below are descriptions of the ones that haven't.
+Most of these are toggles for settings that have been explained above, but below are descriptions of the ones that haven't. Unfortunately I haven't been able to get gamepad button binding to work correctly, so to use them with wheels/controllers/etc, you will need to use another program such as [VoiceAttack](https://voiceattack.com/) (highly recommended) or [AutoHotKey](https://www.autohotkey.com/).
 * Set Fuel to Required - This sets your fuel to the current required amount that auto fuel would add. Meant to be used when auto fuel is disabled.
 * Report Current Temperature - On trigger, reads aloud the current air and track temperatures.
 * Print Previous Lap Info - This prints the previous lap's fuel usage info to the in-game chat. Ex: `## Previous lap - 20.4 laps, 0.345gal, 3.234mpg, 15.324gal(3.7) extra ##`
