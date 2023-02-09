@@ -6,7 +6,7 @@ Welcome to the iR-Fuel-Companion wiki!
 3. That's it! Double click the icon created on your desktop and it will open and be ready to go. You may need to run it as an administrator for the keybindings to work, depending on your set-up.
 
 # Logging
-![Logging Screen](https://www.renovamenia.com/files/public/janewsome63/iR_Fuel_Companion/images/reference_1.png)
+![Logging Screen](https://www.renovamenia.com/files/iracing/other/iR_Fuel_Companion/images/reference_1.png)
 This is an example of what the logging screen looks like. This prints a log of many useful variables, and saves them to the logs directory in the user folder ("C:\User\<username>\AppData\Local\iR Fuel Companion"). It can easily be copied and pasted for sending to teammates and such. None of the text is dynamic, and once printed, it won't change. Here is a list of things that it will print:
 * Program version (on startup)
 * Update notifications (on startup, if enabled)
@@ -17,7 +17,7 @@ This is an example of what the logging screen looks like. This prints a log of m
 * Pit report (on tow/pit, lists the lap number, stint length, average lap time, average fuel used, average fuel economy, total fuel used, tire wears and tire temps)
 
 # Settings
-![Settings Screen](https://www.renovamenia.com/files/public/janewsome63/iR_Fuel_Companion/images/reference_2.png)
+![Settings Screen](https://www.renovamenia.com/files/iracing/other/iR_Fuel_Companion/images/reference_2.png)
 This is the settings screen. Here's descriptions of what each of them do:
 
 ## Fueling
