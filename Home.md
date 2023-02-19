@@ -2,12 +2,12 @@ Welcome to the iR-Fuel-Companion wiki!
 
 # Installation
 1. Go to the [releases](https://github.com/janewsome63/iR-Fuel-Companion/releases) page, and click "Assets" for the latest listed release. From the files that are shown, download "iR_Fuel_Companion_Installer.exe". You can also download the installer from the mirror on my personal server [here](https://www.renovamenia.com/files/iracing/?sort_by=mod&sort_as=desc&dir=other/iR_Fuel_Companion/releases/). These are the only two official sources.
-2. Run the installer. By default it will install in "C:\Program Files (x86)\iR Fuel Companion". You can select anywhere you wish, though, it won't have any impact on functionality.
+2. Run the installer. By default it will install in `C:\Program Files (x86)\iR Fuel Companion`. You can select anywhere you wish, though, it won't have any impact on functionality.
 3. That's it! Double click the icon created on your desktop and it will open and be ready to go. You may need to run it as an administrator for the keybindings to work, depending on your set-up.
 
 # Logging
 ![Logging Screen](https://www.renovamenia.com/files/iracing/other/iR_Fuel_Companion/images/reference_1.png)
-This is an example of what the logging screen looks like. This prints a log of many useful variables, and saves them to the logs directory in the user folder ("C:\User\%username%\AppData\Local\iR Fuel Companion"). It can easily be copied and pasted for sending to teammates and such. None of the text is dynamic, and once printed, it won't change. Here is a list of things that it will print:
+This is an example of what the logging screen looks like. This prints a log of many useful variables, and saves them to the logs directory in the user folder: `C:\User\%username%\AppData\Local\iR Fuel Companion`. It can easily be copied and pasted for sending to teammates and such. None of the text is dynamic, and once printed, it won't change. Here is a list of things that it will print:
 * Program version (on startup)
 * Update notifications (on startup, if enabled)
 * Race weekend info (on sim connect, lists the track, car, track length, date, track rubber and max fuel percentage)
